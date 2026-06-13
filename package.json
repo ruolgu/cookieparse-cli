@@ -1,0 +1,16 @@
+{
+  "name": "cookieparse-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Parse Set-Cookie headers into a table with flags and expiry.",
+  "author": "Claire Reed",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/parser.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "start": "node --experimental-strip-types src/cli.ts"
+  }
+}
